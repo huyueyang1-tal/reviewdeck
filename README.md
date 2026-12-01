@@ -1,5 +1,7 @@
 # reviewdeck
 
+English | [简体中文](README.zh-CN.md)
+
 Split large PR diffs into reviewable sub-patches via LLM-assigned groups.
 
 ## Status
@@ -39,6 +41,8 @@ npx skills add neutree-ai/reviewdeck --skill reviewdeck --global
 ```
 
 ## Review A PR
+
+Run `gh pr diff` in the repository under review, not in the reviewdeck checkout:
 
 ```bash
 gh pr diff 123 > pr.diff
